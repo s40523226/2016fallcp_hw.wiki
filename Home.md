@@ -8,3 +8,10 @@ Welcome to the 2016fallcp_hw wiki
 程式能力 - 利用工具安排規劃特定格式化流程的能力.
 
 想像能力 - 因想而成像, 思令其成真之能力.
+
+請學員在課堂上, 以分組學習及討論模式, 利用 Brython-Server 架構 (主機), 執行 https://github.com/mdecourse/2016fallcp/blob/master/Python3Programs.txt 中的程式, 並將心得寫在個人的 2016fallcp_hw wiki 筆記區.
+上課進度  w4
+
+後教從設定變更porxy解決網路問題.
+
+再把如何用ShareX錄製影片
