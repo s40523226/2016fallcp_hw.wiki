@@ -1,5 +1,5 @@
 Welcome to the 2016fallcp_hw wiki
-上課進度  w1
+上課進度  w1 w2
 
 自學能力 + 程式能力 + 想像能力 = 創造力
 
@@ -12,6 +12,13 @@ Welcome to the 2016fallcp_hw wiki
 請學員在課堂上, 以分組學習及討論模式, 利用 Brython-Server 架構 (主機), 執行 https://github.com/mdecourse/2016fallcp/blob/master/Python3Programs.txt 中的程式, 並將心得寫在個人的 2016fallcp_hw wiki 筆記區.
 上課進度  w4
 
-後教從設定變更porxy解決網路問題.
+程式測試: http://8888.kmol.info
 
-再把如何用ShareX錄製影片
+程式:https://github.com/mdecourse/2016fallcp/blob/master/Python3Programs.txt
+上課進度  w5
+
+從設定變更porxy解決網路問題.
+
+再把如何用ShareX錄製影片的方式再教一次
+
+自己去kmolab/blog看老師的教學影片
