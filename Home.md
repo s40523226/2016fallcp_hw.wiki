@@ -25,3 +25,5 @@ Welcome to the 2016fallcp_hw wiki
 上課進度w6
 
 git clone克隆倉儲
+mkdir 名稱 (建立子目錄)
+git beanch (所在分支)
