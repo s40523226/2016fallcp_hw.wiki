@@ -15,6 +15,7 @@ Welcome to the 2016fallcp_hw wiki
 程式測試: http://8888.kmol.info
 
 程式:https://github.com/mdecourse/2016fallcp/blob/master/Python3Programs.txt
+
 上課進度  w5
 
 從設定變更porxy解決網路問題.
@@ -22,11 +23,25 @@ Welcome to the 2016fallcp_hw wiki
 再把如何用ShareX錄製影片的方式再教一次
 
 自己去kmolab/blog看老師的教學影片
+
 上課進度w6
 
 git clone克隆倉儲
-mkdir 名稱 (建立子目錄)
+
+cd 名稱 (更換目錄)
+
 git beanch (所在分支)
 
 上課進度w7
-從龐大的資料
+
+從龐大的資料找出你要找的
+ 
+用程式從分組資料中找未分組的人
+
+和符號代表的意義像加#就可以當註解不會執行或頭跟尾有三個單引號也是一樣的效果
+
+end=""可運用來作為變數印出的後置字元預設是 \n (換行)
+
+上課進度w8
+
+期中自評
