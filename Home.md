@@ -22,4 +22,6 @@ Welcome to the 2016fallcp_hw wiki
 再把如何用ShareX錄製影片的方式再教一次
 
 自己去kmolab/blog看老師的教學影片
-上課進度w7
+上課進度w6
+
+git clone克隆倉儲
