@@ -26,11 +26,7 @@ Welcome to the 2016fallcp_hw wiki
 
 上課進度w6
 
-git clone克隆倉儲
-
-cd 名稱 (更換目錄)
-
-git beanch (所在分支)
+學習git clone和git beanch和leo
 
 上課進度w7
 
